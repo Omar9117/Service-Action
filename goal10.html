@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الهدف العاشر: الحد من أوجه عدم المساواة</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fff0f5;
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        .header {
+            background-color: #dd1367;
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+
+        .header p {
+            font-size: 1.2rem;
+            margin-top: 10px;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 20px;
+            color: white;
+            text-decoration: none;
+            background-color: rgba(255,255,255,0.2);
+            padding: 10px 20px;
+            border-radius: 5px;
+        }
+
+        .back-link:hover {
+            background-color: rgba(255,255,255,0.3);
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .section {
+            background-color: white;
+            padding: 30px;
+            margin-bottom: 25px;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .section h2 {
+            color: #dd1367;
+            border-bottom: 3px solid #dd1367;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+
+        .info-box {
+            background-color: #fce4ec;
+            padding: 20px;
+            border-right: 5px solid #dd1367;
+            margin: 15px 0;
+            border-radius: 5px;
+        }
+
+        .info-box h3 {
+            color: #c2185b;
+            margin-top: 0;
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .stat-box {
+            background-color: #f8bbd0;
+            padding: 20px;
+            text-align: center;
+            border-radius: 8px;
+        }
+
+        .stat-number {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #c2185b;
+        }
+
+        .two-columns {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .challenges {
+            background-color: #fff3e0;
+            padding: 20px;
+            border-right: 5px solid #ff9800;
+            border-radius: 5px;
+        }
+
+        .solutions {
+            background-color: #e8f5e9;
+            padding: 20px;
+            border-right: 5px solid #4caf50;
+            border-radius: 5px;
+        }
+
+        .challenges h3 {
+            color: #e65100;
+        }
+
+        .solutions h3 {
+            color: #2e7d32;
+        }
+
+        ul {
+            padding-right: 20px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        .impact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .impact-box {
+            background-color: #f5f5f5;
+            padding: 20px;
+            border-radius: 8px;
+            border-top: 4px solid #dd1367;
+        }
+
+        .impact-box h3 {
+            color: #c2185b;
+        }
+
+        .cta {
+            background-color: #dd1367;
+            color: white;
+            padding: 30px;
+            text-align: center;
+            border-radius: 10px;
+            margin-top: 30px;
+        }
+
+        .cta h2 {
+            color: white;
+            border-bottom: 2px solid white;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background-color: white;
+            color: #dd1367;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin: 10px;
+        }
+
+        .cta-button:hover {
+            background-color: #fce4ec;
+        }
+
+        img {
+            width: 100%;
+            max-width: 800px;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin: 20px auto;
+            display: block;
+        }
+
+        @media (max-width: 768px) {
+            .two-columns {
+                grid-template-columns: 1fr;
+            }
+
+            .header h1 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>الهدف العاشر: الحد من أوجه عدم المساواة</h1>
+        <p>الحد من انعدام المساواة داخل البلدان وفيما بينها</p>
+        <a href="index.html" class="back-link">← العودة للصفحة الرئيسية</a>
+    </div>
+
+    <div class="container">
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=800&h=300&fit=crop" 
+             alt="المساواة"
+             onerror="this.style.display='none'">
+
+        <div class="section">
+            <h2>نظرة عامة</h2>
+            <p>
+                عدم المساواة يعني أن الناس ليسوا متساوين. بعض الناس لديهم مال أكثر وفرص أفضل من غيرهم. هذا يحدث داخل كل بلد وبين البلدان المختلفة. الهدف العاشر يريد تقليل هذا الفرق وجعل الحياة عادلة للجميع.
+            </p>
+            
+            <div class="stats">
+                <div class="stat-box">
+                    <div class="stat-number">71%</div>
+                    <div>من سكان العالم يعيشون في بلدان تزداد فيها عدم المساواة</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">22%</div>
+                    <div>من الدخل العالمي يذهب لأغنى 1%</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">2030</div>
+                    <div>الهدف: مجتمعات أكثر عدالة</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>الأهداف الرئيسية</h2>
+            
+            <div class="info-box">
+                <h3>10.1 تقليل الفرق في الدخل</h3>
+                <p>مساعدة الفقراء لكي يزيد دخلهم أسرع من باقي الناس بحلول عام 2030.</p>
+            </div>
+
+            <div class="info-box">
+                <h3>10.2 إشراك الجميع في المجتمع</h3>
+                <p>إعطاء فرصة للجميع للمشاركة في المجتمع والعمل والسياسة، بغض النظر عن السن أو الجنس أو الإعاقة أو اللون أو الدين.</p>
+            </div>
+
+            <div class="info-box">
+                <h3>10.3 إعطاء فرص متساوية للجميع</h3>
+                <p>ضمان أن الجميع لديهم نفس الفرص، وإلغاء القوانين والقواعد التي تميز ضد بعض الناس.</p>
+            </div>
+
+            <div class="info-box">
+                <h3>10.4 تحسين الأجور والمساعدة</h3>
+                <p>تحسين نظام الأجور والمساعدة المالية للفقراء لتحقيق المساواة تدريجياً.</p>
+            </div>
+
+            <div class="info-box">
+                <h3>10.5 تحسين نظام التجارة</h3>
+                <p>تحسين طريقة عمل التجارة والبنوك العالمية لمساعدة الجميع.</p>
+            </div>
+
+            <div class="info-box">
+                <h3>10.6 إعطاء صوت للبلدان الفقيرة</h3>
+                <p>إعطاء البلدان الفقيرة فرصة أكبر للمشاركة في القرارات المهمة في العالم.</p>
+            </div>
+
+            <div class="info-box">
+                <h3>10.7 تسهيل السفر والهجرة</h3>
+                <p>تسهيل سفر الناس وهجرتهم بشكل آمن ومنظم.</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>إحصائيات مهمة</h2>
+            <div class="stats">
+                <div class="stat-box">
+                    <div class="stat-number">22%</div>
+                    <div>من الدخل العالمي يذهب لأغنى 1%</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">50%</div>
+                    <div>من الدخل العالمي يذهب لأغنى 10%</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">71%</div>
+                    <div>من سكان العالم يعيشون في بلدان تزداد فيها عدم المساواة</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">272</div>
+                    <div>مليون مهاجر حول العالم</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">3x</div>
+                    <div>دخل أغنى 10% يساوي 3 أضعاف أفقر 40%</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">60%</div>
+                    <div>من النساء يعملن في الاقتصاد غير الرسمي</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>التحديات والحلول</h2>
+            <div class="two-columns">
+                <div class="challenges">
+                    <h3>المشاكل الموجودة</h3>
+                    <ul>
+                        <li>الفرق الكبير بين الأغنياء والفقراء</li>
+                        <li>بعض الناس لا يستطيعون الذهاب للمدرسة أو المستشفى</li>
+                        <li>التمييز ضد النساء أو بسبب اللون أو الدين</li>
+                        <li>الفرق بين المدن والقرى</li>
+                        <li>الفرق بين البلدان الغنية والفقيرة</li>
+                        <li>بعض الناس لا يجدون فرص عمل</li>
+                    </ul>
+                </div>
+                <div class="solutions">
+                    <h3>كيف نحل المشاكل</h3>
+                    <ul>
+                        <li>تحسين نظام الضرائب ليكون عادل</li>
+                        <li>زيادة المدارس والمستشفيات للجميع</li>
+                        <li>إلغاء القوانين التي تميز ضد الناس</li>
+                        <li>تحسين الطرق والخدمات في القرى</li>
+                        <li>مساعدة البلدان الفقيرة</li>
+                        <li>إيجاد فرص عمل للجميع</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>أنواع عدم المساواة</h2>
+            
+            <div class="info-box">
+                <h3>الفرق في المال</h3>
+                <p>الفرق الكبير بين الأغنياء والفقراء. أغنى 1% من الناس في العالم يملكون أكثر من نصف أموال العالم.</p>
+            </div>
+
+            <div class="info-box">
+                <h3>الفرق بين الرجال والنساء</h3>
+                <p>النساء والبنات يواجهون تمييز في المدرسة والعمل والراتب. الرجال يأخذون راتب أكثر من النساء في معظم البلدان.</p>
+            </div>
+
+            <div class="info-box">
+                <h3>الفرق بين البلدان</h3>
+                <p>الفرق الكبير بين البلدان الغنية والفقيرة. البلدان الفقيرة تواجه صعوبات أكثر في التجارة والمال.</p>
+            </div>
+
+            <div class="info-box">
+                <h3>الفرق بين المدن والقرى</h3>
+                <p>الفرق في الخدمات بين المدن والقرى. القرى غالباً لا يوجد فيها خدمات جيدة مثل المدارس والمستشفيات.</p>
+            </div>
+
+            <div class="info-box">
+                <h3>الفرق في التعليم</h3>
+                <p>بعض الأطفال لا يستطيعون الذهاب للمدرسة. الأطفال الفقراء أو الذين يعيشون في القرى لديهم فرص أقل في التعليم.</p>
+            </div>
+
+            <div class="info-box">
+                <h3>الفرق في الصحة</h3>
+                <p>بعض الناس لا يستطيعون الذهاب للمستشفى. الفقراء لديهم فرص أقل في الحصول على علاج جيد.</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>التأثير على المجتمع</h2>
+            <div class="impact-grid">
+                <div class="impact-box">
+                    <h3>الاقتصاد</h3>
+                    <p>عندما يكون الناس متساوين، الاقتصاد ينمو بشكل أفضل. عندما يكون الفقراء لديهم مال أكثر، يشترون أكثر ويساعدون الاقتصاد.</p>
+                </div>
+                <div class="impact-box">
+                    <h3>الصحة</h3>
+                    <p>عندما يكون الناس متساوين، الجميع يتمتعون بصحة أفضل. المجتمعات العادلة أكثر صحة.</p>
+                </div>
+                <div class="impact-box">
+                    <h3>التعليم</h3>
+                    <p>عندما يكون التعليم متساوي، الجميع لديهم فرص متساوية. التعليم الجيد يساعد الناس على النجاح.</p>
+                </div>
+                <div class="impact-box">
+                    <h3>الاستقرار</h3>
+                    <p>عندما يكون الناس متساوين، المجتمع يكون أكثر استقراراً. عدم المساواة الكبيرة تسبب مشاكل وصراعات.</p>
+                </div>
+                <div class="impact-box">
+                    <h3>التعاون</h3>
+                    <p>عندما يكون الناس متساوين، يتعاونون أكثر ويثقون ببعضهم. المساواة تقوي العلاقات بين الناس.</p>
+                </div>
+                <div class="impact-box">
+                    <h3>التنمية</h3>
+                    <p>المساواة مهمة لتحقيق التنمية. بدون مساواة، لا يمكن تحقيق أهداف التنمية المستدامة.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>التقدم المحرز</h2>
+            
+            <div class="info-box">
+                <h3>ما تم إنجازه</h3>
+                <p>• تحسين المدارس والمستشفيات في كثير من البلدان<br>
+                • زيادة عدد النساء في البرلمانات والحكومات<br>
+                • تحسين قوانين السفر والهجرة في بعض البلدان<br>
+                • الناس أصبحوا أكثر وعياً بأهمية المساواة<br>
+                • تحسين المساعدة للفقراء والضعفاء<br>
+                • تقليل الفرق في الراتب بين الرجال والنساء في بعض البلدان</p>
+            </div>
+
+            <div class="info-box">
+                <h3>المشاكل المتبقية</h3>
+                <p>• الفرق بين الأغنياء والفقراء لا يزال كبير<br>
+                • 71% من الناس في العالم يعيشون في بلدان يزداد فيها الفرق<br>
+                • الفرق بين الرجال والنساء لا يزال موجود في معظم البلدان<br>
+                • الفرق بين البلدان الغنية والفقيرة كبير<br>
+                • بعض الناس لا يستطيعون الوصول للخدمات الأساسية<br>
+                • نحتاج قوانين أكثر عدالة</p>
+            </div>
+        </div>
+
+        <div class="cta">
+            <h2>كيف يمكنك المساهمة؟</h2>
+            <p style="font-size: 1.1rem; margin: 20px 0;">
+                كل فرد يمكنه المساهمة في تحقيق الهدف العاشر من خلال:
+            </p>
+            <div style="text-align: right; max-width: 600px; margin: 0 auto;">
+                <p>معاملة الجميع باحترام وعدالة</p>
+                <p>قبول الجميع بغض النظر عن الاختلافات</p>
+                <p>دعم التعليم للجميع</p>
+                <p>إعطاء فرص عمل متساوية للجميع</p>
+                <p>نشر الوعي بأهمية المساواة</p>
+                <p>مساعدة الجمعيات التي تعمل على تحقيق المساواة</p>
+            </div>
+            <div style="margin-top: 30px;">
+                <a href="index.html" class="cta-button">استكشف الأهداف الأخرى</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

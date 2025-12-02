@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أهداف التنمية المستدامة</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            color: #fff;
+        }
+
+        .container {
+            max-width: 1200px;
+            width: 100%;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+            text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.3);
+            animation: fadeInDown 1s ease-out;
+        }
+
+        .subtitle {
+            font-size: 1.5rem;
+            margin-bottom: 3rem;
+            opacity: 0.95;
+            animation: fadeInUp 1s ease-out;
+        }
+
+        .goals-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .goal-card {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+            color: #333;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .goal-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+        }
+
+        .goal-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: linear-gradient(90deg, var(--goal-color), var(--goal-color-light));
+        }
+
+        .goal-card.goal-6 {
+            --goal-color: #26bde2;
+            --goal-color-light: #4dd0e1;
+        }
+
+        .goal-card.goal-7 {
+            --goal-color: #fcc30b;
+            --goal-color-light: #ffd54f;
+        }
+
+        .goal-card.goal-10 {
+            --goal-color: #dd1367;
+            --goal-color-light: #e91e63;
+        }
+
+        .goal-image {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 15px;
+            margin-bottom: 20px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .goal-number {
+            font-size: 3rem;
+            font-weight: bold;
+            color: var(--goal-color);
+            margin-bottom: 10px;
+        }
+
+        .goal-title {
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin-bottom: 15px;
+            color: #333;
+        }
+
+        .goal-description {
+            font-size: 1rem;
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .goal-button {
+            background: linear-gradient(135deg, var(--goal-color), var(--goal-color-light));
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 25px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .goal-button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.5rem;
+            }
+
+            .subtitle {
+                font-size: 1.2rem;
+            }
+
+            .goals-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>أهداف التنمية المستدامة</h1>
+        <p class="subtitle">بناء مستقبل أفضل للجميع</p>
+
+        <div class="goals-container">
+            <!-- الهدف السادس: المياه النظيفة والنظافة الصحية -->
+            <div class="goal-card goal-6">
+                <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=400&h=300&fit=crop" 
+                     alt="الهدف السادس" 
+                     class="goal-image"
+                     onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22300%22%3E%3Crect fill=%22%2326bde2%22 width=%22400%22 height=%22300%22/%3E%3Ctext fill=%22white%22 font-size=%2240%22 x=%2250%25%22 y=%2250%25%22 text-anchor=%22middle%22 dy=%22.3em%22%3Eالهدف 6%3C/text%3E%3C/svg%3E'">
+                <div class="goal-number">6</div>
+                <h2 class="goal-title">المياه النظيفة والنظافة الصحية</h2>
+                <p class="goal-description">
+                    ضمان توافر المياه وخدمات الصرف الصحي للجميع وإدارتها بشكل مستدام
+                </p>
+                <button class="goal-button" onclick="window.location.href='goal6.html'">
+                    اكتشف المزيد
+                </button>
+            </div>
+
+            <!-- الهدف السابع: طاقة نظيفة وبأسعار معقولة -->
+            <div class="goal-card goal-7">
+                <img src="https://images.unsplash.com/photo-1466611653911-95081537e5b7?w=400&h=300&fit=crop" 
+                     alt="الهدف السابع" 
+                     class="goal-image"
+                     onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22300%22%3E%3Crect fill=%22%23fcc30b%22 width=%22400%22 height=%22300%22/%3E%3Ctext fill=%22white%22 font-size=%2240%22 x=%2250%25%22 y=%2250%25%22 text-anchor=%22middle%22 dy=%22.3em%22%3Eالهدف 7%3C/text%3E%3C/svg%3E'">
+                <div class="goal-number">7</div>
+                <h2 class="goal-title">طاقة نظيفة وبأسعار معقولة</h2>
+                <p class="goal-description">
+                    ضمان حصول الجميع على خدمات الطاقة الحديثة الموثوقة والمستدامة
+                </p>
+                <button class="goal-button" onclick="window.location.href='goal7.html'">
+                    اكتشف المزيد
+                </button>
+            </div>
+
+            <!-- الهدف العاشر: الحد من أوجه عدم المساواة -->
+            <div class="goal-card goal-10">
+                <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=400&h=300&fit=crop" 
+                     alt="الهدف العاشر" 
+                     class="goal-image"
+                     onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22300%22%3E%3Crect fill=%22%23dd1367%22 width=%22400%22 height=%22300%22/%3E%3Ctext fill=%22white%22 font-size=%2240%22 x=%2250%25%22 y=%2250%25%22 text-anchor=%22middle%22 dy=%22.3em%22%3Eالهدف 10%3C/text%3E%3C/svg%3E'">
+                <div class="goal-number">10</div>
+                <h2 class="goal-title">الحد من أوجه عدم المساواة</h2>
+                <p class="goal-description">
+                    الحد من انعدام المساواة داخل البلدان وفيما بينها
+                </p>
+                <button class="goal-button" onclick="window.location.href='goal10.html'">
+                    اكتشف المزيد
+                </button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
